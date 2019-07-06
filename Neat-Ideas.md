@@ -1,0 +1,4 @@
+Just keeping track of cool ideas other people have had.
+
+- "Added a new level modifier - acid rain. When present acid drops will frequently rain from the sky." [link](https://www.reddit.com/r/roguelikedev/comments/c9n1yw/sharing_saturday_266/et1dfgu/)
+- "Added a new level modifier - shrinking dimension. The level will slowly shrink in size until it collapses (and you will die). So you need to complete it before it happens." [link](https://www.reddit.com/r/roguelikedev/comments/c9n1yw/sharing_saturday_266/et1dfgu/)
